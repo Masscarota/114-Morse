@@ -62,7 +62,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Aexk0ijS8_Dx7eku6pog-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Traduis la lettre et l&#39;affiche" vertex="1">
-          <mxGeometry height="60" width="120" x="357" y="610" as="geometry" />
+          <mxGeometry height="60" width="120" x="357" y="630" as="geometry" />
         </mxCell>
         <mxCell id="Aexk0ijS8_Dx7eku6pog-21" edge="1" parent="1" source="Aexk0ijS8_Dx7eku6pog-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Aexk0ijS8_Dx7eku6pog-14" value="OUI">
           <mxGeometry relative="1" as="geometry">
@@ -78,8 +78,8 @@
         <mxCell id="Aexk0ijS8_Dx7eku6pog-19" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Il y a t-il un caractères restant ?" vertex="1">
           <mxGeometry height="130" width="188" x="323" y="780" as="geometry" />
         </mxCell>
-        <mxCell id="Aexk0ijS8_Dx7eku6pog-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="La phrase est finie et est correctement affichées" vertex="1">
-          <mxGeometry height="60" width="120" x="600" y="1030" as="geometry" />
+        <mxCell id="Aexk0ijS8_Dx7eku6pog-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="La phrase est finie et est correctement affichée" vertex="1">
+          <mxGeometry height="60" width="120" x="610" y="990" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
