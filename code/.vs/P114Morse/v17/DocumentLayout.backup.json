@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Module\\2eme_annee\\114 morse\\code\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E5C28A7-8CC8-481B-84EC-30C83858CE8C}|P114Morse\\P114Morse.csproj|d:\\module\\2eme_annee\\114 morse\\code\\p114morse\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E5C28A7-8CC8-481B-84EC-30C83858CE8C}|P114Morse\\P114Morse.csproj|solutionrelative:p114morse\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Module\\2eme_annee\\114 morse\\code\\P114Morse\\Program.cs",
+              "RelativeDocumentMoniker": "P114Morse\\Program.cs",
+              "ToolTip": "D:\\Module\\2eme_annee\\114 morse\\code\\P114Morse\\Program.cs",
+              "RelativeToolTip": "P114Morse\\Program.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAAAOEAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T06:16:24.781Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
