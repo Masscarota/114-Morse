@@ -28,6 +28,9 @@ namespace P114Morse
 
                 if (userchoice == "1")
                 {
+                    choix = false;
+                    Console.Clear();
+
                     while (isInvalidCharacter == true)
                     {
                         Console.WriteLine(" ");
@@ -188,10 +191,14 @@ namespace P114Morse
                             }
                         }
                     }
+                    Console.ReadKey();
                     break;
                 }
-                if (userchoice == "2")
+                else if (userchoice == "2")
                 {
+                    choix = false;
+                    Console.Clear();
+
                     bool bonchoix2 = true;
                     while (bonchoix2 == true)
                     {
@@ -204,50 +211,165 @@ namespace P114Morse
 
                         Console.Write("Veuillez entrer votre choix : ");
                         Console.WriteLine(" ");
-                        String choixbases = Console.ReadLine();
-                        if (choixbases == "1")
+                        string ChoiceBase = Console.ReadLine();
+
+                        if (ChoiceBase == "1")
                         {
+                            bonchoix2 = false;
+                            bool validDecimal = false;
+
+                            while (!validDecimal) 
+                            {
+                                Console.Write("Entrez un nombre décimal : ");
+                                string input = Console.ReadLine();
+
+                                if (int.TryParse(input, out int decimalNumber))
+                                {
+                                    string binary = Convert.ToString(decimalNumber, 2);
+                                    Console.WriteLine($"Le nombre {decimalNumber} en binaire est : {binary}");
+                                    validDecimal = true; 
+                                }
+                                else
+                                {
+                                    Console.WriteLine("Erreur : veuillez entrer un entier valide.");
+                                }
+                            }
+
+                            Console.ReadKey();
+                        }
+                        else if (ChoiceBase == "2")
+                        {
+                            bonchoix2 = false;
+                            bool validBinary = false;
+
+                            while (!validBinary) 
+                            {
+                                Console.Write("Entrez un nombre binaire : ");
+                                string binaryInput = Console.ReadLine();
+
+                                
+                                if (!string.IsNullOrEmpty(binaryInput) && binaryInput.All(c => c == '0' || c == '1'))
+                                {
+                                    try
+                                    {
+                                        int decimalNumber = Convert.ToInt32(binaryInput, 2);
+                                        Console.WriteLine($"Le nombre binaire {binaryInput} en décimal est : {decimalNumber}");
+                                        validBinary = true; 
+                                    }
+                                    catch
+                                    {
+                                        Console.WriteLine("Erreur : conversion impossible.");
+                                    }
+                                }
+                                else
+                                {
+                                    Console.WriteLine("Erreur : veuillez entrer un nombre binaire valide (composé uniquement de 0 et 1).");
+                                }
+                            }
+
+                            Console.ReadKey();
+
 
                         }
-                        if (choixbases == "2")
+                        else if (ChoiceBase == "3")
                         {
+                            bonchoix2 = false;
+                            bool validBinary = false;
 
+                            while (!validBinary) 
+                            {
+                                Console.Write("Entrez un nombre binaire : ");
+                                string binaryInput = Console.ReadLine();
+
+                                
+                                if (!string.IsNullOrEmpty(binaryInput) && binaryInput.All(c => c == '0' || c == '1'))
+                                {
+                                    try
+                                    {
+                                        
+                                        int decimalNumber = Convert.ToInt32(binaryInput, 2);
+
+                                        
+                                        string octalNumber = Convert.ToString(decimalNumber, 8);
+
+                                        Console.WriteLine($"Le nombre binaire {binaryInput} en octal est : {octalNumber}");
+                                        validBinary = true; 
+                                    }
+                                    catch
+                                    {
+                                        Console.WriteLine("Erreur : conversion impossible.");
+                                    }
+                                }
+                                else
+                                {
+                                    Console.WriteLine("Erreur : veuillez entrer un nombre binaire valide (composé uniquement de 0 et 1).");
+                                }
+                            }
+
+                            Console.ReadKey();
                         }
-                        if (choixbases == "3")
+                        else if (ChoiceBase == "4")
                         {
+                            bonchoix2 = false;
+                            bool validOctal = false;
 
-                        }
-                        if (choixbases == "4")
-                        {
+                            while (!validOctal) 
+                            {
+                                Console.Write("Entrez un nombre octal : ");
+                                string octalInput = Console.ReadLine();
 
+                                
+                                if (!string.IsNullOrEmpty(octalInput) && octalInput.All(c => c >= '0' && c <= '7'))
+                                {
+                                    try
+                                    {
+                                        
+                                        int decimalNumber = Convert.ToInt32(octalInput, 8);
+
+                                       
+                                        string binaryNumber = Convert.ToString(decimalNumber, 2);
+
+                                        Console.WriteLine($"Le nombre octal {octalInput} en binaire est : {binaryNumber}");
+                                        validOctal = true; 
+                                    }
+                                    catch
+                                    {
+                                        Console.WriteLine("Erreur : conversion impossible.");
+                                    }
+                                }
+                                else
+                                {
+                                    Console.WriteLine("Erreur : veuillez entrer un nombre octal valide (chiffres de 0 à 7 uniquement).");
+                                }
+                            }
+
+                            Console.ReadKey();
                         }
                         else
                         {
+                            Console.Clear();
+                            bonchoix2 = true;
                             Console.WriteLine("Choix inéxistant");
                             Console.WriteLine(" ");
-                            bonchoix2 = true;
                         }
 
                     }
 
                 }
-                if (userchoice == "3")
+                else if (userchoice == "3")
                 {
-
+                    choix = false;
                 }
                 else
                 {
-                    Console.WriteLine("Choix inéxistant");
-                    Console.WriteLine("");
+                    
                     choix = true;
                     Console.Clear();
+                    Console.WriteLine("Choix inéxistant");
+                    Console.WriteLine("");
                 }
             }
-
-            
-
-            
-            
+  
         }
     }
 }
