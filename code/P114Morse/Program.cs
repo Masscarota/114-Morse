@@ -1,5 +1,4 @@
-﻿
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -22,7 +21,7 @@ namespace P114Morse
                 Console.Write("Veuillez entrer votre choix : ");
 
                 string userchoice = Console.ReadLine();
-                
+
                 bool isInvalidCharacter = true;
 
 
@@ -218,16 +217,37 @@ namespace P114Morse
                             bonchoix2 = false;
                             bool validDecimal = false;
 
-                            while (!validDecimal) 
+                            while (!validDecimal)
                             {
                                 Console.Write("Entrez un nombre décimal : ");
                                 string input = Console.ReadLine();
 
                                 if (int.TryParse(input, out int decimalNumber))
                                 {
-                                    string binary = Convert.ToString(decimalNumber, 2);
+                                    // Conversion décimal -> binaire (divisions successives par 2)
+                                    string binary = "";
+                                    long temp = Math.Abs((long)decimalNumber);
+
+                                    if (temp == 0)
+                                    {
+                                        binary = "0";
+                                    }
+                                    else
+                                    {
+                                        while (temp > 0)
+                                        {
+                                            binary = (temp % 2) + binary;
+                                            temp = temp / 2;
+                                        }
+
+                                        if (decimalNumber < 0)
+                                        {
+                                            binary = "-" + binary;
+                                        }
+                                    }
+
                                     Console.WriteLine($"Le nombre {decimalNumber} en binaire est : {binary}");
-                                    validDecimal = true; 
+                                    validDecimal = true;
                                 }
                                 else
                                 {
@@ -242,19 +262,28 @@ namespace P114Morse
                             bonchoix2 = false;
                             bool validBinary = false;
 
-                            while (!validBinary) 
+                            while (!validBinary)
                             {
                                 Console.Write("Entrez un nombre binaire : ");
                                 string binaryInput = Console.ReadLine();
 
-                                
+
                                 if (!string.IsNullOrEmpty(binaryInput) && binaryInput.All(c => c == '0' || c == '1'))
                                 {
                                     try
                                     {
-                                        int decimalNumber = Convert.ToInt32(binaryInput, 2);
+                                        // Conversion binaire -> décimal (on multiplie par 2 à chaque chiffre)
+                                        int decimalNumber = 0;
+                                        foreach (char c in binaryInput)
+                                        {
+                                            checked
+                                            {
+                                                decimalNumber = decimalNumber * 2 + (c - '0');
+                                            }
+                                        }
+
                                         Console.WriteLine($"Le nombre binaire {binaryInput} en décimal est : {decimalNumber}");
-                                        validBinary = true; 
+                                        validBinary = true;
                                     }
                                     catch
                                     {
@@ -276,24 +305,45 @@ namespace P114Morse
                             bonchoix2 = false;
                             bool validBinary = false;
 
-                            while (!validBinary) 
+                            while (!validBinary)
                             {
                                 Console.Write("Entrez un nombre binaire : ");
                                 string binaryInput = Console.ReadLine();
 
-                                
+
                                 if (!string.IsNullOrEmpty(binaryInput) && binaryInput.All(c => c == '0' || c == '1'))
                                 {
                                     try
                                     {
-                                        
-                                        int decimalNumber = Convert.ToInt32(binaryInput, 2);
+                                        // Binaire -> décimal (à la main)
+                                        int decimalNumber = 0;
+                                        foreach (char c in binaryInput)
+                                        {
+                                            checked
+                                            {
+                                                decimalNumber = decimalNumber * 2 + (c - '0');
+                                            }
+                                        }
 
-                                        
-                                        string octalNumber = Convert.ToString(decimalNumber, 8);
+                                        // Décimal -> octal (divisions successives par 8)
+                                        string octalNumber = "";
+                                        int temp = decimalNumber;
+
+                                        if (temp == 0)
+                                        {
+                                            octalNumber = "0";
+                                        }
+                                        else
+                                        {
+                                            while (temp > 0)
+                                            {
+                                                octalNumber = (temp % 8) + octalNumber;
+                                                temp = temp / 8;
+                                            }
+                                        }
 
                                         Console.WriteLine($"Le nombre binaire {binaryInput} en octal est : {octalNumber}");
-                                        validBinary = true; 
+                                        validBinary = true;
                                     }
                                     catch
                                     {
@@ -313,24 +363,45 @@ namespace P114Morse
                             bonchoix2 = false;
                             bool validOctal = false;
 
-                            while (!validOctal) 
+                            while (!validOctal)
                             {
                                 Console.Write("Entrez un nombre octal : ");
                                 string octalInput = Console.ReadLine();
 
-                                
+
                                 if (!string.IsNullOrEmpty(octalInput) && octalInput.All(c => c >= '0' && c <= '7'))
                                 {
                                     try
                                     {
-                                        
-                                        int decimalNumber = Convert.ToInt32(octalInput, 8);
+                                        // Octal -> décimal (on multiplie par 8 à chaque chiffre)
+                                        int decimalNumber = 0;
+                                        foreach (char c in octalInput)
+                                        {
+                                            checked
+                                            {
+                                                decimalNumber = decimalNumber * 8 + (c - '0');
+                                            }
+                                        }
 
-                                       
-                                        string binaryNumber = Convert.ToString(decimalNumber, 2);
+                                        // Décimal -> binaire (divisions successives par 2)
+                                        string binaryNumber = "";
+                                        int temp = decimalNumber;
+
+                                        if (temp == 0)
+                                        {
+                                            binaryNumber = "0";
+                                        }
+                                        else
+                                        {
+                                            while (temp > 0)
+                                            {
+                                                binaryNumber = (temp % 2) + binaryNumber;
+                                                temp = temp / 2;
+                                            }
+                                        }
 
                                         Console.WriteLine($"Le nombre octal {octalInput} en binaire est : {binaryNumber}");
-                                        validOctal = true; 
+                                        validOctal = true;
                                     }
                                     catch
                                     {
@@ -362,15 +433,14 @@ namespace P114Morse
                 }
                 else
                 {
-                    
+
                     choix = true;
                     Console.Clear();
                     Console.WriteLine("Choix inéxistant");
                     Console.WriteLine("");
                 }
             }
-  
+
         }
     }
 }
-
