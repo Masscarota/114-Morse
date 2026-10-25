@@ -16,7 +16,7 @@ namespace P114Morse
                 Console.WriteLine("=== Couteau Suisse - Utilitaires ===");
                 Console.WriteLine("1. Convertir du texte en code Morse");
                 Console.WriteLine("2. Convertir des nombres entre différentes bases (Décimal <> Binaire <> Octal)");
-                Console.WriteLine("3. Sténographie");
+                
 
                 Console.Write("Veuillez entrer votre choix : ");
 
@@ -155,7 +155,7 @@ namespace P114Morse
                             }
                             else if (letter == 'W')
                             {
-                                Console.Write("-..- ");
+                                Console.Write(".-- ");
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'X')
@@ -426,10 +426,6 @@ namespace P114Morse
 
                     }
 
-                }
-                else if (userchoice == "3")
-                {
-                    choix = false;
                 }
                 else
                 {
