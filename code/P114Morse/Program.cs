@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using System.Threading;
 using System.Threading.Tasks;
 
 namespace P114Morse
@@ -16,7 +17,7 @@ namespace P114Morse
                 Console.WriteLine("=== Couteau Suisse - Utilitaires ===");
                 Console.WriteLine("1. Convertir du texte en code Morse");
                 Console.WriteLine("2. Convertir des nombres entre différentes bases (Décimal <> Binaire <> Octal)");
-                
+
 
                 Console.Write("Veuillez entrer votre choix : ");
 
@@ -46,136 +47,245 @@ namespace P114Morse
                             if (letter == 'A')
                             {
                                 Console.Write(".- ");
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'B')
                             {
                                 Console.Write("-... ");
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'C')
                             {
                                 Console.Write("-.-. ");
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'D')
                             {
                                 Console.Write("-.. ");
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'E')
                             {
                                 Console.Write(". ");
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'F')
                             {
                                 Console.Write("..-. ");
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'G')
                             {
                                 Console.Write("--. ");
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'H')
                             {
                                 Console.Write(".... ");
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'I')
                             {
                                 Console.Write(".. ");
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'J')
                             {
                                 Console.Write(".--- ");
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'K')
                             {
                                 Console.Write("-.- ");
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'L')
                             {
                                 Console.Write(".-.. ");
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'M')
                             {
                                 Console.Write("-- ");
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'N')
                             {
                                 Console.Write("-. ");
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'O')
                             {
                                 Console.Write("--- ");
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'P')
                             {
                                 Console.Write(".--. ");
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'Q')
                             {
                                 Console.Write("--.- ");
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'R')
                             {
                                 Console.Write(".-. ");
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'S')
                             {
                                 Console.Write("... ");
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'T')
                             {
                                 Console.Write("- ");
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'U')
                             {
                                 Console.Write("..- ");
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'V')
                             {
                                 Console.Write("...- ");
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'W')
                             {
                                 Console.Write(".-- ");
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'X')
                             {
                                 Console.Write("-..- ");
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'Y')
                             {
                                 Console.Write("-.-- ");
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == 'Z')
                             {
                                 Console.Write("--.. ");
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 300); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Console.Beep(800, 100); Thread.Sleep(100);
+                                Thread.Sleep(200);
                                 isInvalidCharacter = false;
                             }
                             else if (letter == ' ')
                             {
                                 Console.Write("/");
+                                Thread.Sleep(600);
                                 isInvalidCharacter = false;
                             }
                             else
